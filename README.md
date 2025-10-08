@@ -1,4 +1,4 @@
-# Heya, I am Kulsum 👋
+# Heya, I am Kulsum ✨
 
 ### 👩‍💻 About Me
 **Information Technology student**   
